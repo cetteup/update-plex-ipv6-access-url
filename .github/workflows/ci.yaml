@@ -24,7 +24,7 @@ jobs:
         with:
           go-version-file: ${{ matrix.go-version-file }}
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: latest
           only-new-issues: true
